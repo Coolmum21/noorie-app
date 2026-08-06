@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>noorie — "I'm here" typography exploration</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@500;600&family=Manrope:wght@600;700&family=Outfit:wght@500;600&family=DM+Sans:wght@500;600&family=Sora:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#101A36;
+    --navy-light:#1B2A54;
+    --navy-card:#182446;
+    --navy-line:#2A3866;
+    --gold:#F6C85F;
+    --cream:#FFF8EC;
+    --moon-grey:#B8BDCC;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    background:#05070f;
+    font-family:'Nunito Sans',sans-serif;
+    color:var(--cream);
+    min-height:100vh;
+    padding:56px 24px 80px;
+    display:flex;flex-direction:column;align-items:center;
+    gap:44px;
+  }
+  h1{font-size:22px;font-weight:700;text-align:center;}
+  h1 span{color:var(--gold);}
+  .subtitle{color:var(--moon-grey);font-size:14px;text-align:center;max-width:460px;margin-top:-30px;line-height:1.6;}
+
+  .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;max-width:1000px;width:100%;}
+  .card{
+    background:radial-gradient(120% 100% at 50% 0%,var(--navy-light) 0%,var(--navy) 65%);
+    border:1px solid var(--navy-line);border-radius:24px;
+    padding:32px 20px 24px;
+    display:flex;flex-direction:column;align-items:center;gap:16px;
+  }
+  .btn-demo{
+    width:150px;height:150px;border-radius:50%;
+    background:radial-gradient(circle at 38% 32%,#FFE7A8,var(--gold) 72%);
+    box-shadow:0 0 34px rgba(246,200,95,.35);
+    display:flex;align-items:center;justify-content:center;text-align:center;
+    color:var(--navy);
+  }
+  .font-name{font-family:'Nunito Sans',sans-serif;font-weight:700;font-size:14px;color:var(--cream);}
+  .font-desc{font-family:'Nunito Sans',sans-serif;font-size:12.5px;color:var(--moon-grey);line-height:1.6;text-align:left;}
+
+  .recommendation{
+    max-width:560px;background:#0d1530;border:1px solid #1e294f;border-radius:20px;
+    padding:26px 28px;text-align:left;
+  }
+  .recommendation h2{font-size:16px;margin-bottom:12px;color:var(--gold);}
+  .recommendation p{font-size:13.5px;color:var(--moon-grey);line-height:1.7;margin-bottom:10px;}
+  .recommendation p:last-child{margin-bottom:0;}
+  .recommendation b{color:var(--cream);}
+</style>
+</head>
+<body>
+
+<h1><span>noorie</span> — "I'm here" typography</h1>
+<p class="subtitle">Five fresh candidates, moving away from Nunito specifically for this button — same glowing circle, same colours, only the letterform changes.</p>
+
+<div class="row">
+
+  <div class="card">
+    <div class="btn-demo"><span style="font-family:'Poppins',sans-serif;font-weight:600;font-size:19px;">I'm here</span></div>
+    <div class="font-name">Poppins</div>
+    <div class="font-desc">Geometric and even-weighted, so it reads as clean and confident rather than shouty. Very widely used in premium consumer apps, which gives it an "I've seen this feel trustworthy before" quality. Slightly less "soft" than the others — the circles in the letterforms are true geometric circles, not organic curves.</div>
+  </div>
+
+  <div class="card">
+    <div class="btn-demo"><span style="font-family:'Manrope',sans-serif;font-weight:700;font-size:18px;">I'm here</span></div>
+    <div class="font-name">Manrope</div>
+    <div class="font-desc">Low-contrast and quiet — the letters don't compete with the glow around them. This is the one I'd call most "calm": nothing about it draws attention to itself, it just sits there feeling settled. Reads a touch more corporate-premium than warm, so it depends how much warmth you want this specific moment to carry.</div>
+  </div>
+
+  <div class="card">
+    <div class="btn-demo"><span style="font-family:'Outfit',sans-serif;font-weight:600;font-size:19px;">I'm here</span></div>
+    <div class="font-name">Outfit</div>
+    <div class="font-desc">Rounder terminals than Poppins or Manrope, so it keeps more of the "soft" and "friendly" brief while still reading modern rather than playful. This is the closest of the five to what Nunito was going for, just executed with a bit more polish and restraint — likely the safest pick if you want warmth without risk.</div>
+  </div>
+
+  <div class="card">
+    <div class="btn-demo"><span style="font-family:'DM Sans',sans-serif;font-weight:600;font-size:18px;">I'm here</span></div>
+    <div class="font-name">DM Sans</div>
+    <div class="font-desc">Humanist rather than geometric — the letters have slight, natural variation like handwriting once did before it was smoothed out, which is where "elegant" comes from here rather than roundness. Reads calm and easy on the eyes at this size. The most understated of the five; some might find it a little plain next to the glow.</div>
+  </div>
+
+  <div class="card">
+    <div class="btn-demo"><span style="font-family:'Sora',sans-serif;font-weight:600;font-size:18px;">I'm here</span></div>
+    <div class="font-name">Sora</div>
+    <div class="font-desc">Distinctive without being loud — a few letterforms (the "m" especially) have a slightly unusual, memorable shape that gives the button a bit of personality. Increasingly common in wellness and mindfulness apps specifically, so it carries genuine "premium calm app" signal. Worth checking it doesn't feel too trend-driven for a brand meant to feel timeless.</div>
+  </div>
+
+</div>
+
+<div class="recommendation">
+  <h2>My take</h2>
+  <p>If I had to pick one: <b>Outfit</b>. It's the only one of the five that keeps real warmth in the letterforms — round bowls, soft terminals — while still looking considerably more refined than Nunito did in this spot. It threads your whole brief (soft, friendly, calm, premium) without leaning hard into any single one of those at the expense of the others.</p>
+  <p>If you want to push further toward "premium" and are willing to trade a little warmth for it, <b>Manrope</b> is the one — it's the most restrained and the least likely to ever feel busy or young. If you'd rather lean into personality and don't mind a slightly more contemporary, trend-aware feel, <b>Sora</b> is worth a longer look.</p>
+</div>
+
+</body>
+</html>

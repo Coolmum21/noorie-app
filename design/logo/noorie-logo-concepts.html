@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>noorie — logo concepts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&family=Nunito+Sans:wght@400;600;700&family=Caveat:wght@600;700&family=Patrick+Hand&family=Kalam:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#101A36;
+    --navy-deep:#0B132B;
+    --gold:#F6C85F;
+    --cream:#FFF8EC;
+    --moon-grey:#B8BDCC;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    background:#05070f;
+    font-family:'Nunito Sans',sans-serif;
+    color:var(--cream);
+    min-height:100vh;
+    padding:56px 24px 80px;
+    display:flex;flex-direction:column;align-items:center;
+    gap:56px;
+  }
+  h1{font-size:22px;font-weight:700;text-align:center;}
+  h1 span{color:var(--gold);}
+  .subtitle{color:var(--moon-grey);font-size:14px;text-align:center;max-width:480px;margin-top:-40px;line-height:1.6;}
+
+  .row{display:flex;gap:48px;flex-wrap:wrap;justify-content:center;align-items:flex-start;}
+  .variant{display:flex;flex-direction:column;align-items:center;gap:16px;}
+  .variant-label{font-size:13px;font-weight:700;color:var(--moon-grey);text-align:center;max-width:200px;line-height:1.5;}
+  .variant-label b{color:var(--cream);display:block;font-size:15px;margin-bottom:4px;}
+
+  .icon-lg{width:180px;height:180px;}
+  .icon-sm-row{display:flex;gap:14px;align-items:center;}
+  .icon-sm-row .icon-40{width:40px;height:40px;}
+  .icon-sm-row .icon-24{width:24px;height:24px;}
+  .icon-sm-row span{font-size:10px;color:var(--moon-grey);display:block;text-align:center;margin-top:4px;}
+
+  .section-label{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:-30px;}
+
+  .recommendation{
+    max-width:520px;background:#0d1530;border:1px solid #1e294f;border-radius:20px;
+    padding:28px 28px;text-align:left;
+  }
+  .recommendation h2{font-size:16px;margin-bottom:12px;color:var(--gold);}
+  .recommendation p{font-size:13.5px;color:var(--moon-grey);line-height:1.7;margin-bottom:10px;}
+  .recommendation p:last-child{margin-bottom:0;}
+  .recommendation b{color:var(--cream);}
+</style>
+</head>
+<body>
+
+<h1><span>noorie</span> — logo concepts</h1>
+<p class="subtitle">Three variations built to your spec — midnight navy, glowing golden lowercase "n", bedside-lamp glow rather than neon. Shown large, then at 40px and 24px to test app-icon legibility.</p>
+
+<div class="section-label">Variant A — the "n" alone</div>
+<div class="row">
+  <div class="variant">
+    <svg class="icon-lg" viewBox="0 0 200 200">
+      <defs>
+        <filter id="glowA" x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur stdDeviation="7" result="blur"/>
+          <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+      </defs>
+      <rect width="200" height="200" rx="44" fill="var(--navy)"/>
+      <text x="100" y="132" font-family="Nunito" font-weight="800" font-size="112" fill="var(--gold)" text-anchor="middle" filter="url(#glowA)">n</text>
+    </svg>
+    <div class="icon-sm-row">
+      <div>
+        <svg class="icon-40" viewBox="0 0 200 200">
+          <rect width="200" height="200" rx="44" fill="var(--navy)"/>
+          <text x="100" y="132" font-family="Nunito" font-weight="800" font-size="112" fill="var(--gold)" text-anchor="middle">n</text>
+        </svg>
+        <span>40px</span>
+      </div>
+      <div>
+        <svg class="icon-24" viewBox="0 0 200 200">
+          <rect width="200" height="200" rx="44" fill="var(--navy)"/>
+          <text x="100" y="132" font-family="Nunito" font-weight="800" font-size="112" fill="var(--gold)" text-anchor="middle">n</text>
+        </svg>
+        <span>24px</span>
+      </div>
+    </div>
+    <div class="variant-label"><b>Version A</b>Single glowing "n". No moon, no stars. The letter becomes the symbol.</div>
+  </div>
+</div>
+
+<div class="section-label">Variant B — crescent behind</div>
+<div class="row">
+  <div class="variant">
+    <svg class="icon-lg" viewBox="0 0 200 200">
+      <defs>
+        <filter id="glowB" x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur stdDeviation="7" result="blur"/>
+          <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+      </defs>
+      <rect width="200" height="200" rx="44" fill="var(--navy)"/>
+      <path d="M 128 44 A 34 34 0 1 0 128 96 A 26 26 0 1 1 128 44 Z" fill="var(--gold)" opacity="0.55"/>
+      <text x="100" y="142" font-family="Nunito" font-weight="800" font-size="102" fill="var(--gold)" text-anchor="middle" filter="url(#glowB)">n</text>
+    </svg>
+    <div class="icon-sm-row">
+      <div>
+        <svg class="icon-40" viewBox="0 0 200 200">
+          <rect width="200" height="200" rx="44" fill="var(--navy)"/>
+          <path d="M 128 44 A 34 34 0 1 0 128 96 A 26 26 0 1 1 128 44 Z" fill="var(--gold)" opacity="0.55"/>
+          <text x="100" y="142" font-family="Nunito" font-weight="800" font-size="102" fill="var(--gold)" text-anchor="middle">n</text>
+        </svg>
+        <span>40px</span>
+      </div>
+      <div>
+        <svg class="icon-24" viewBox="0 0 200 200">
+          <rect width="200" height="200" rx="44" fill="var(--navy)"/>
+          <path d="M 128 44 A 34 34 0 1 0 128 96 A 26 26 0 1 1 128 44 Z" fill="var(--gold)" opacity="0.55"/>
+          <text x="100" y="142" font-family="Nunito" font-weight="800" font-size="102" fill="var(--gold)" text-anchor="middle">n</text>
+        </svg>
+        <span>24px</span>
+      </div>
+    </div>
+    <div class="variant-label"><b>Version B</b>A tiny crescent behind the "n". Connects to night, but risks reading as a generic sleep-app mark.</div>
+  </div>
+</div>
+
+<div class="section-label">Variant C — sparkle above</div>
+<div class="row">
+  <div class="variant">
+    <svg class="icon-lg" viewBox="0 0 200 200">
+      <defs>
+        <filter id="glowC" x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur stdDeviation="7" result="blur"/>
+          <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+        <filter id="glowSparkle" x="-100%" y="-100%" width="300%" height="300%">
+          <feGaussianBlur stdDeviation="3" result="blur"/>
+          <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+      </defs>
+      <rect width="200" height="200" rx="44" fill="var(--navy)"/>
+      <path d="M132 40 C133 50 138 55 148 56 C138 57 133 62 132 72 C131 62 126 57 116 56 C126 55 131 50 132 40 Z" fill="var(--gold)" filter="url(#glowSparkle)"/>
+      <text x="100" y="142" font-family="Nunito" font-weight="800" font-size="102" fill="var(--gold)" text-anchor="middle" filter="url(#glowC)">n</text>
+    </svg>
+    <div class="icon-sm-row">
+      <div>
+        <svg class="icon-40" viewBox="0 0 200 200">
+          <rect width="200" height="200" rx="44" fill="var(--navy)"/>
+          <path d="M132 40 C133 50 138 55 148 56 C138 57 133 62 132 72 C131 62 126 57 116 56 C126 55 131 50 132 40 Z" fill="var(--gold)"/>
+          <text x="100" y="142" font-family="Nunito" font-weight="800" font-size="102" fill="var(--gold)" text-anchor="middle">n</text>
+        </svg>
+        <span>40px</span>
+      </div>
+      <div>
+        <svg class="icon-24" viewBox="0 0 200 200">
+          <rect width="200" height="200" rx="44" fill="var(--navy)"/>
+          <path d="M132 40 C133 50 138 55 148 56 C138 57 133 62 132 72 C131 62 126 57 116 56 C126 55 131 50 132 40 Z" fill="var(--gold)"/>
+          <text x="100" y="142" font-family="Nunito" font-weight="800" font-size="102" fill="var(--gold)" text-anchor="middle">n</text>
+        </svg>
+        <span>24px</span>
+      </div>
+    </div>
+    <div class="variant-label"><b>Version C</b>A tiny sparkle above the "n" — "Noorie = little light," but adds a second element to read at small sizes.</div>
+  </div>
+</div>
+
+<div class="recommendation">
+  <h2>My take</h2>
+  <p><b>Version A</b> is the strongest choice, for the same reason you landed there — at 24px (roughly real app-icon size on a home screen), a lone glowing letter stays legible and calm, while B and C both start to lose their secondary element and can read as a smudge next to the "n." The "n" alone also means the mark can't be mistaken for a generic moon-and-stars wellness icon, which is a real risk with B specifically.</p>
+  <p>On the typeface: <b>true "Nunito Rounded" isn't available as a free web font</b> — what's shown here is standard Nunito at Black weight (900), which already has quite rounded terminals by design and is the closest honest match without licensing a separate rounded cut. If the exact rounded terminals matter a lot to you, <b>Fredoka</b> or <b>Baloo 2</b> are free alternatives with more pronounced rounding, though both read slightly more playful than Nunito — worth a side-by-side if you want to check before committing.</p>
+  <p>Your instinct about making the "n" slightly organic rather than geometrically perfect is a good one — it's the kind of detail that's hard to fake with a stock font and would be worth commissioning a custom letterform for once you're past prototyping, rather than something I can meaningfully fake with CSS here.</p>
+</div>
+
+<div class="section-label">Soft-cursive alternatives — A &amp; C only</div>
+<p class="subtitle" style="margin-top:-20px;">A genuinely calligraphic script would fight the "calm, premium" brief and lose legibility fast at icon size — so these three sit deliberately closer to relaxed handwriting than flowing script.</p>
+
+<div class="row">
+  <div class="variant">
+    <svg class="icon-lg" viewBox="0 0 200 200">
+      <defs><filter id="glowCaveatA" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+      <rect width="200" height="200" rx="44" fill="var(--navy)"/>
+      <text x="100" y="128" font-family="Caveat" font-weight="700" font-size="130" fill="var(--gold)" text-anchor="middle" filter="url(#glowCaveatA)">n</text>
+    </svg>
+    <div class="icon-sm-row">
+      <div><svg class="icon-40" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><text x="100" y="128" font-family="Caveat" font-weight="700" font-size="130" fill="var(--gold)" text-anchor="middle">n</text></svg><span>40px</span></div>
+      <div><svg class="icon-24" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><text x="100" y="128" font-family="Caveat" font-weight="700" font-size="130" fill="var(--gold)" text-anchor="middle">n</text></svg><span>24px</span></div>
+    </div>
+    <div class="variant-label"><b>Caveat</b>Warmest and most "handwritten note" of the three. Legibility drops noticeably at 24px — the tail can blur into the glow.</div>
+  </div>
+
+  <div class="variant">
+    <svg class="icon-lg" viewBox="0 0 200 200">
+      <defs><filter id="glowKalamA" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+      <rect width="200" height="200" rx="44" fill="var(--navy)"/>
+      <text x="100" y="130" font-family="Kalam" font-weight="700" font-size="110" fill="var(--gold)" text-anchor="middle" filter="url(#glowKalamA)">n</text>
+    </svg>
+    <div class="icon-sm-row">
+      <div><svg class="icon-40" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><text x="100" y="130" font-family="Kalam" font-weight="700" font-size="110" fill="var(--gold)" text-anchor="middle">n</text></svg><span>40px</span></div>
+      <div><svg class="icon-24" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><text x="100" y="130" font-family="Kalam" font-weight="700" font-size="110" fill="var(--gold)" text-anchor="middle">n</text></svg><span>24px</span></div>
+    </div>
+    <div class="variant-label"><b>Kalam</b>A middle ground — visibly handwritten but with sturdier strokes than Caveat. Holds up better small.</div>
+  </div>
+
+  <div class="variant">
+    <svg class="icon-lg" viewBox="0 0 200 200">
+      <defs><filter id="glowPatrickA" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+      <rect width="200" height="200" rx="44" fill="var(--navy)"/>
+      <text x="100" y="130" font-family="Patrick Hand" font-size="112" fill="var(--gold)" text-anchor="middle" filter="url(#glowPatrickA)">n</text>
+    </svg>
+    <div class="icon-sm-row">
+      <div><svg class="icon-40" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><text x="100" y="130" font-family="Patrick Hand" font-size="112" fill="var(--gold)" text-anchor="middle">n</text></svg><span>40px</span></div>
+      <div><svg class="icon-24" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><text x="100" y="130" font-family="Patrick Hand" font-size="112" fill="var(--gold)" text-anchor="middle">n</text></svg><span>24px</span></div>
+    </div>
+    <div class="variant-label"><b>Patrick Hand</b>Least cursive of the three — reads as a person's print, not script. Most legible small, least "flowing."</div>
+  </div>
+</div>
+
+<div class="row">
+  <div class="variant">
+    <svg class="icon-lg" viewBox="0 0 200 200">
+      <defs>
+        <filter id="glowCaveatC" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        <filter id="glowSparkleC1" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <rect width="200" height="200" rx="44" fill="var(--navy)"/>
+      <path d="M132 38 C133 48 138 53 148 54 C138 55 133 60 132 70 C131 60 126 55 116 54 C126 53 131 48 132 38 Z" fill="var(--gold)" filter="url(#glowSparkleC1)"/>
+      <text x="100" y="140" font-family="Caveat" font-weight="700" font-size="118" fill="var(--gold)" text-anchor="middle" filter="url(#glowCaveatC)">n</text>
+    </svg>
+    <div class="icon-sm-row">
+      <div><svg class="icon-40" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><path d="M132 38 C133 48 138 53 148 54 C138 55 133 60 132 70 C131 60 126 55 116 54 C126 53 131 48 132 38 Z" fill="var(--gold)"/><text x="100" y="140" font-family="Caveat" font-weight="700" font-size="118" fill="var(--gold)" text-anchor="middle">n</text></svg><span>40px</span></div>
+      <div><svg class="icon-24" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><path d="M132 38 C133 48 138 53 148 54 C138 55 133 60 132 70 C131 60 126 55 116 54 C126 53 131 48 132 38 Z" fill="var(--gold)"/><text x="100" y="140" font-family="Caveat" font-weight="700" font-size="118" fill="var(--gold)" text-anchor="middle">n</text></svg><span>24px</span></div>
+    </div>
+    <div class="variant-label"><b>Caveat + sparkle</b>Two soft elements together — pretty large, but crowds fastest at 24px of all six shown here.</div>
+  </div>
+
+  <div class="variant">
+    <svg class="icon-lg" viewBox="0 0 200 200">
+      <defs>
+        <filter id="glowKalamC" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        <filter id="glowSparkleC2" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <rect width="200" height="200" rx="44" fill="var(--navy)"/>
+      <path d="M132 38 C133 48 138 53 148 54 C138 55 133 60 132 70 C131 60 126 55 116 54 C126 53 131 48 132 38 Z" fill="var(--gold)" filter="url(#glowSparkleC2)"/>
+      <text x="100" y="142" font-family="Kalam" font-weight="700" font-size="100" fill="var(--gold)" text-anchor="middle" filter="url(#glowKalamC)">n</text>
+    </svg>
+    <div class="icon-sm-row">
+      <div><svg class="icon-40" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><path d="M132 38 C133 48 138 53 148 54 C138 55 133 60 132 70 C131 60 126 55 116 54 C126 53 131 48 132 38 Z" fill="var(--gold)"/><text x="100" y="142" font-family="Kalam" font-weight="700" font-size="100" fill="var(--gold)" text-anchor="middle">n</text></svg><span>40px</span></div>
+      <div><svg class="icon-24" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><path d="M132 38 C133 48 138 53 148 54 C138 55 133 60 132 70 C131 60 126 55 116 54 C126 53 131 48 132 38 Z" fill="var(--gold)"/><text x="100" y="142" font-family="Kalam" font-weight="700" font-size="100" fill="var(--gold)" text-anchor="middle">n</text></svg><span>24px</span></div>
+    </div>
+    <div class="variant-label"><b>Kalam + sparkle</b>Best-balanced of the C pairings — the sturdier letterform leaves the sparkle room to read clearly.</div>
+  </div>
+
+  <div class="variant">
+    <svg class="icon-lg" viewBox="0 0 200 200">
+      <defs>
+        <filter id="glowPatrickC" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        <filter id="glowSparkleC3" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <rect width="200" height="200" rx="44" fill="var(--navy)"/>
+      <path d="M132 38 C133 48 138 53 148 54 C138 55 133 60 132 70 C131 60 126 55 116 54 C126 53 131 48 132 38 Z" fill="var(--gold)" filter="url(#glowSparkleC3)"/>
+      <text x="100" y="140" font-family="Patrick Hand" font-size="102" fill="var(--gold)" text-anchor="middle" filter="url(#glowPatrickC)">n</text>
+    </svg>
+    <div class="icon-sm-row">
+      <div><svg class="icon-40" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><path d="M132 38 C133 48 138 53 148 54 C138 55 133 60 132 70 C131 60 126 55 116 54 C126 53 131 48 132 38 Z" fill="var(--gold)"/><text x="100" y="140" font-family="Patrick Hand" font-size="102" fill="var(--gold)" text-anchor="middle">n</text></svg><span>40px</span></div>
+      <div><svg class="icon-24" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><path d="M132 38 C133 48 138 53 148 54 C138 55 133 60 132 70 C131 60 126 55 116 54 C126 53 131 48 132 38 Z" fill="var(--gold)"/><text x="100" y="140" font-family="Patrick Hand" font-size="102" fill="var(--gold)" text-anchor="middle">n</text></svg><span>24px</span></div>
+    </div>
+    <div class="variant-label"><b>Patrick Hand + sparkle</b>Clearest of the six at small size, but the least "flowing" — closer to print than script.</div>
+  </div>
+</div>
+
+<div class="recommendation">
+  <h2>On going cursive</h2>
+  <p>Worth naming the tension directly: every cursive/handwriting font trades legibility for warmth, and that trade gets steeper the smaller the icon gets. A true flowing script would look lovely at 180px and turn to mush at 24px — which is exactly the size it needs to work at on a phone home screen.</p>
+  <p>Of the three, <b>Kalam</b> is the one I'd actually ship — it reads as handwritten without dissolving at icon size, and it pairs well with either A or C. Caveat is the prettiest large but the riskiest small; Patrick Hand is the safest small but barely reads as "cursive" at all, more like tidy print.</p>
+</div>
+
+</body>
+</html>

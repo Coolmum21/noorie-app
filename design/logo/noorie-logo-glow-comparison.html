@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>noorie — glow comparison</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@900&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#101A36;
+    --gold:#F6C85F;
+    --cream:#FFF8EC;
+    --moon-grey:#B8BDCC;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    background:#05070f;
+    font-family:'Nunito Sans',sans-serif;
+    color:var(--cream);
+    min-height:100vh;
+    padding:56px 24px 80px;
+    display:flex;flex-direction:column;align-items:center;
+    gap:48px;
+  }
+  h1{font-size:22px;font-weight:700;text-align:center;}
+  h1 span{color:var(--gold);}
+  .subtitle{color:var(--moon-grey);font-size:14px;text-align:center;max-width:460px;margin-top:-32px;line-height:1.6;}
+
+  .row{display:flex;gap:56px;flex-wrap:wrap;justify-content:center;align-items:flex-start;}
+  .variant{display:flex;flex-direction:column;align-items:center;gap:16px;}
+  .variant-label{font-size:13px;font-weight:700;color:var(--moon-grey);text-align:center;max-width:210px;line-height:1.5;}
+  .variant-label b{color:var(--cream);display:block;font-size:16px;margin-bottom:4px;}
+
+  .icon-lg{width:180px;height:180px;}
+  .icon-sm-row{display:flex;gap:14px;align-items:center;}
+  .icon-sm-row .icon-40{width:40px;height:40px;}
+  .icon-sm-row .icon-24{width:24px;height:24px;}
+  .icon-sm-row span{font-size:10px;color:var(--moon-grey);display:block;text-align:center;margin-top:4px;}
+
+  .recommendation{
+    max-width:520px;background:#0d1530;border:1px solid #1e294f;border-radius:20px;
+    padding:26px 28px;text-align:left;
+  }
+  .recommendation h2{font-size:16px;margin-bottom:12px;color:var(--gold);}
+  .recommendation p{font-size:13.5px;color:var(--moon-grey);line-height:1.7;margin-bottom:10px;}
+  .recommendation p:last-child{margin-bottom:0;}
+  .recommendation b{color:var(--cream);}
+</style>
+</head>
+<body>
+
+<h1><span>noorie</span> — glow comparison</h1>
+<p class="subtitle">Nunito Black, Version C — same mark, three glow intensities. Shown large, then at 40px and 24px.</p>
+
+<div class="row">
+
+  <div class="variant">
+    <svg class="icon-lg" viewBox="0 0 200 200">
+      <defs>
+        <filter id="glowStrong" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        <filter id="glowStrongS" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <rect width="200" height="200" rx="44" fill="var(--navy)"/>
+      <path d="M132 40 C133 50 138 55 148 56 C138 57 133 62 132 72 C131 62 126 57 116 56 C126 55 131 50 132 40 Z" fill="var(--gold)" filter="url(#glowStrongS)"/>
+      <text x="100" y="142" font-family="Nunito" font-weight="900" font-size="102" fill="var(--gold)" text-anchor="middle" filter="url(#glowStrong)">n</text>
+    </svg>
+    <div class="icon-sm-row">
+      <div><svg class="icon-40" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><path d="M132 40 C133 50 138 55 148 56 C138 57 133 62 132 72 C131 62 126 57 116 56 C126 55 131 50 132 40 Z" fill="var(--gold)"/><text x="100" y="142" font-family="Nunito" font-weight="900" font-size="102" fill="var(--gold)" text-anchor="middle">n</text></svg><span>40px</span></div>
+      <div><svg class="icon-24" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><path d="M132 40 C133 50 138 55 148 56 C138 57 133 62 132 72 C131 62 126 57 116 56 C126 55 131 50 132 40 Z" fill="var(--gold)"/><text x="100" y="142" font-family="Nunito" font-weight="900" font-size="102" fill="var(--gold)" text-anchor="middle">n</text></svg><span>24px</span></div>
+    </div>
+    <div class="variant-label"><b>Original glow</b>stdDeviation 7 (letter), 3 (sparkle). The version shown so far — a soft but noticeable halo.</div>
+  </div>
+
+  <div class="variant">
+    <svg class="icon-lg" viewBox="0 0 200 200">
+      <defs>
+        <filter id="glowSoft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        <filter id="glowSoftS" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="1.5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <rect width="200" height="200" rx="44" fill="var(--navy)"/>
+      <path d="M132 40 C133 50 138 55 148 56 C138 57 133 62 132 72 C131 62 126 57 116 56 C126 55 131 50 132 40 Z" fill="var(--gold)" filter="url(#glowSoftS)"/>
+      <text x="100" y="142" font-family="Nunito" font-weight="900" font-size="102" fill="var(--gold)" text-anchor="middle" filter="url(#glowSoft)">n</text>
+    </svg>
+    <div class="icon-sm-row">
+      <div><svg class="icon-40" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><path d="M132 40 C133 50 138 55 148 56 C138 57 133 62 132 72 C131 62 126 57 116 56 C126 55 131 50 132 40 Z" fill="var(--gold)"/><text x="100" y="142" font-family="Nunito" font-weight="900" font-size="102" fill="var(--gold)" text-anchor="middle">n</text></svg><span>40px</span></div>
+      <div><svg class="icon-24" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><path d="M132 40 C133 50 138 55 148 56 C138 57 133 62 132 72 C131 62 126 57 116 56 C126 55 131 50 132 40 Z" fill="var(--gold)"/><text x="100" y="142" font-family="Nunito" font-weight="900" font-size="102" fill="var(--gold)" text-anchor="middle">n</text></svg><span>24px</span></div>
+    </div>
+    <div class="variant-label"><b>Subtle glow</b>stdDeviation 3.5 / 1.5. A gentle lift off the background rather than a visible halo — closer to "warm ink" than "light source."</div>
+  </div>
+
+  <div class="variant">
+    <svg class="icon-lg" viewBox="0 0 200 200">
+      <rect width="200" height="200" rx="44" fill="var(--navy)"/>
+      <path d="M132 40 C133 50 138 55 148 56 C138 57 133 62 132 72 C131 62 126 57 116 56 C126 55 131 50 132 40 Z" fill="var(--gold)"/>
+      <text x="100" y="142" font-family="Nunito" font-weight="900" font-size="102" fill="var(--gold)" text-anchor="middle">n</text>
+    </svg>
+    <div class="icon-sm-row">
+      <div><svg class="icon-40" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><path d="M132 40 C133 50 138 55 148 56 C138 57 133 62 132 72 C131 62 126 57 116 56 C126 55 131 50 132 40 Z" fill="var(--gold)"/><text x="100" y="142" font-family="Nunito" font-weight="900" font-size="102" fill="var(--gold)" text-anchor="middle">n</text></svg><span>40px</span></div>
+      <div><svg class="icon-24" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><path d="M132 40 C133 50 138 55 148 56 C138 57 133 62 132 72 C131 62 126 57 116 56 C126 55 131 50 132 40 Z" fill="var(--gold)"/><text x="100" y="142" font-family="Nunito" font-weight="900" font-size="102" fill="var(--gold)" text-anchor="middle">n</text></svg><span>24px</span></div>
+    </div>
+    <div class="variant-label"><b>No glow</b>Flat gold, no blur at all. Crisp and clean — but loses the "little light" feeling the whole concept is built on.</div>
+  </div>
+
+</div>
+
+<div class="recommendation">
+  <h2>My take</h2>
+  <p>The <b>subtle glow</b> (middle) is the one I'd pick if the strong version felt like too much. It still reads as light rather than flat colour — especially visible at 40px, where you can just make out the softness around the edges — but it's restrained enough that it won't compete with the "n" for attention, and it holds up cleanly at 24px where the strong glow starts to look slightly hazy against a busy phone home screen with other icons around it.</p>
+  <p>I'd steer away from <b>no glow at all</b> — it's the crispest at small sizes, but it also stops being "a small lamp glowing in a dark room" and becomes just a gold letter on navy, which loses the whole idea the mark is built around.</p>
+</div>
+
+</body>
+</html>

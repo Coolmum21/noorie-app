@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>noorie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#101A36;
+    --navy-light:#1B2A54;
+    --navy-card:#182446;
+    --navy-line:#2A3866;
+    --gold:#F6C85F;
+    --cream:#FFF8EC;
+    --moon-grey:#9AA1C0;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    background:var(--navy);
+    background-image:radial-gradient(1px 1px at 20% 30%, rgba(246,200,95,.5) 0, transparent 100%),
+                      radial-gradient(1px 1px at 65% 15%, rgba(246,200,95,.35) 0, transparent 100%),
+                      radial-gradient(1.5px 1.5px at 85% 40%, rgba(246,200,95,.4) 0, transparent 100%),
+                      radial-gradient(1px 1px at 40% 70%, rgba(246,200,95,.3) 0, transparent 100%),
+                      radial-gradient(1px 1px at 10% 85%, rgba(246,200,95,.35) 0, transparent 100%),
+                      radial-gradient(1.5px 1.5px at 92% 80%, rgba(246,200,95,.3) 0, transparent 100%),
+                      radial-gradient(1px 1px at 55% 92%, rgba(246,200,95,.25) 0, transparent 100%);
+    font-family:'Nunito',sans-serif;
+    color:var(--cream);
+    min-height:100vh;
+    display:flex;flex-direction:column;align-items:center;
+    padding:64px 24px 80px;
+  }
+  .mark{width:64px;height:64px;margin-bottom:20px;}
+  .wordmark{font-weight:900;font-size:26px;letter-spacing:.01em;}
+  .tagline{color:var(--gold);font-size:14px;font-weight:600;margin-top:6px;}
+  .sub{color:var(--moon-grey);font-size:13.5px;max-width:420px;text-align:center;margin-top:16px;line-height:1.6;}
+
+  .sections{width:100%;max-width:640px;margin-top:56px;display:flex;flex-direction:column;gap:28px;}
+  .section-title{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:10px;padding-left:2px;}
+  .link-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;}
+  a.card{
+    display:block;background:var(--navy-card);border:1px solid var(--navy-line);border-radius:14px;
+    padding:16px 18px;text-decoration:none;color:var(--cream);
+    transition:border-color .15s ease, transform .15s ease;
+  }
+  a.card:hover{border-color:var(--gold);transform:translateY(-1px);}
+  .card-title{font-weight:700;font-size:14px;margin-bottom:3px;}
+  .card-desc{font-size:12px;color:var(--moon-grey);line-height:1.5;}
+
+  footer{margin-top:64px;font-size:12px;color:var(--moon-grey);text-align:center;}
+</style>
+</head>
+<body>
+
+<svg class="mark" viewBox="0 0 200 200">
+  <defs>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="200" height="200" rx="44" fill="#101A36"/>
+  <path d="M132 40 C133 50 138 55 148 56 C138 57 133 62 132 72 C131 62 126 57 116 56 C126 55 131 50 132 40 Z" fill="#F6C85F"/>
+  <text x="100" y="142" font-family="Nunito" font-weight="900" font-size="102" fill="#F6C85F" text-anchor="middle" filter="url(#glow)">n</text>
+</svg>
+
+<div class="wordmark">noorie</div>
+<div class="tagline">A little light for long nights.</div>
+<div class="sub">A postpartum emotional-support app — presence and comfort during night feeds, not parenting advice. This site holds the current prototypes, design work, and product spec.</div>
+
+<div class="sections">
+
+  <div>
+    <div class="section-title">Prototypes</div>
+    <div class="link-grid">
+      <a class="card" href="prototypes/v2/noorie-screens-prototype-v2.html">
+        <div class="card-title">v2 — current →</div>
+        <div class="card-desc">Active working prototype. Onboarding, Night Sky, Little Lights, Bright Side, Tonight, Safety Centre, Profile, Premium.</div>
+      </a>
+      <a class="card" href="prototypes/v1/noorie-screens-prototype.html">
+        <div class="card-title">v1 — parked</div>
+        <div class="card-desc">First visual prototype. Kept for reference, not actively developed.</div>
+      </a>
+    </div>
+  </div>
+
+  <div>
+    <div class="section-title">Design</div>
+    <div class="link-grid">
+      <a class="card" href="design/logo/noorie-logo-final.html">
+        <div class="card-title">Final logo</div>
+        <div class="card-desc">Confirmed mark, spec sheet, sizes.</div>
+      </a>
+      <a class="card" href="design/logo/noorie-logo-concepts.html">
+        <div class="card-title">Logo exploration</div>
+        <div class="card-desc">Early concept variations (A / B / C).</div>
+      </a>
+      <a class="card" href="design/typography/noorie-imhere-font-exploration.html">
+        <div class="card-title">"I'm here" typography</div>
+        <div class="card-desc">Font exploration for the hero button.</div>
+      </a>
+    </div>
+  </div>
+
+  <div>
+    <div class="section-title">Product</div>
+    <div class="link-grid">
+      <a class="card" href="docs/noorie-product-spec.md">
+        <div class="card-title">Product spec</div>
+        <div class="card-desc">Vision, personas, features, database, roadmap, privacy & safety.</div>
+      </a>
+      <a class="card" href="admin/noorie-admin-dashboard.html">
+        <div class="card-title">Admin dashboard (mockup)</div>
+        <div class="card-desc">Private analytics view — example data only.</div>
+      </a>
+    </div>
+  </div>
+
+</div>
+
+<footer>Private — not for public distribution.</footer>
+
+</body>
+</html>

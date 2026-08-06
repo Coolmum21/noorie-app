@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>noorie — version C, font comparison</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@900&family=Fredoka:wght@600&family=Baloo+2:wght@600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#101A36;
+    --gold:#F6C85F;
+    --cream:#FFF8EC;
+    --moon-grey:#B8BDCC;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    background:#05070f;
+    font-family:'Nunito Sans',sans-serif;
+    color:var(--cream);
+    min-height:100vh;
+    padding:56px 24px 80px;
+    display:flex;flex-direction:column;align-items:center;
+    gap:48px;
+  }
+  h1{font-size:22px;font-weight:700;text-align:center;}
+  h1 span{color:var(--gold);}
+  .subtitle{color:var(--moon-grey);font-size:14px;text-align:center;max-width:460px;margin-top:-32px;line-height:1.6;}
+
+  .row{display:flex;gap:56px;flex-wrap:wrap;justify-content:center;align-items:flex-start;}
+  .variant{display:flex;flex-direction:column;align-items:center;gap:16px;}
+  .variant-label{font-size:13px;font-weight:700;color:var(--moon-grey);text-align:center;max-width:210px;line-height:1.5;}
+  .variant-label b{color:var(--cream);display:block;font-size:16px;margin-bottom:4px;}
+
+  .icon-lg{width:180px;height:180px;}
+  .icon-sm-row{display:flex;gap:14px;align-items:center;}
+  .icon-sm-row .icon-40{width:40px;height:40px;}
+  .icon-sm-row .icon-24{width:24px;height:24px;}
+  .icon-sm-row span{font-size:10px;color:var(--moon-grey);display:block;text-align:center;margin-top:4px;}
+
+  .recommendation{
+    max-width:520px;background:#0d1530;border:1px solid #1e294f;border-radius:20px;
+    padding:26px 28px;text-align:left;
+  }
+  .recommendation h2{font-size:16px;margin-bottom:12px;color:var(--gold);}
+  .recommendation p{font-size:13.5px;color:var(--moon-grey);line-height:1.7;margin-bottom:10px;}
+  .recommendation p:last-child{margin-bottom:0;}
+  .recommendation b{color:var(--cream);}
+</style>
+</head>
+<body>
+
+<h1><span>noorie</span> — version C, three fonts</h1>
+<p class="subtitle">Same mark, same colours, same glow — only the "n" changes. Shown large, then at 40px and 24px for real icon-size legibility.</p>
+
+<div class="row">
+
+  <div class="variant">
+    <svg class="icon-lg" viewBox="0 0 200 200">
+      <defs>
+        <filter id="glowN1" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        <filter id="glowS1" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <rect width="200" height="200" rx="44" fill="var(--navy)"/>
+      <path d="M132 40 C133 50 138 55 148 56 C138 57 133 62 132 72 C131 62 126 57 116 56 C126 55 131 50 132 40 Z" fill="var(--gold)" filter="url(#glowS1)"/>
+      <text x="100" y="142" font-family="Nunito" font-weight="900" font-size="102" fill="var(--gold)" text-anchor="middle" filter="url(#glowN1)">n</text>
+    </svg>
+    <div class="icon-sm-row">
+      <div><svg class="icon-40" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><path d="M132 40 C133 50 138 55 148 56 C138 57 133 62 132 72 C131 62 126 57 116 56 C126 55 131 50 132 40 Z" fill="var(--gold)"/><text x="100" y="142" font-family="Nunito" font-weight="900" font-size="102" fill="var(--gold)" text-anchor="middle">n</text></svg><span>40px</span></div>
+      <div><svg class="icon-24" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><path d="M132 40 C133 50 138 55 148 56 C138 57 133 62 132 72 C131 62 126 57 116 56 C126 55 131 50 132 40 Z" fill="var(--gold)"/><text x="100" y="142" font-family="Nunito" font-weight="900" font-size="102" fill="var(--gold)" text-anchor="middle">n</text></svg><span>24px</span></div>
+    </div>
+    <div class="variant-label"><b>Nunito Black</b>Rounded terminals, sturdy strokes. Most neutral of the three — reads as calm and modern, least distinctive.</div>
+  </div>
+
+  <div class="variant">
+    <svg class="icon-lg" viewBox="0 0 200 200">
+      <defs>
+        <filter id="glowN2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        <filter id="glowS2" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <rect width="200" height="200" rx="44" fill="var(--navy)"/>
+      <path d="M132 40 C133 50 138 55 148 56 C138 57 133 62 132 72 C131 62 126 57 116 56 C126 55 131 50 132 40 Z" fill="var(--gold)" filter="url(#glowS2)"/>
+      <text x="100" y="140" font-family="Fredoka" font-weight="600" font-size="106" fill="var(--gold)" text-anchor="middle" filter="url(#glowN2)">n</text>
+    </svg>
+    <div class="icon-sm-row">
+      <div><svg class="icon-40" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><path d="M132 40 C133 50 138 55 148 56 C138 57 133 62 132 72 C131 62 126 57 116 56 C126 55 131 50 132 40 Z" fill="var(--gold)"/><text x="100" y="140" font-family="Fredoka" font-weight="600" font-size="106" fill="var(--gold)" text-anchor="middle">n</text></svg><span>40px</span></div>
+      <div><svg class="icon-24" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><path d="M132 40 C133 50 138 55 148 56 C138 57 133 62 132 72 C131 62 126 57 116 56 C126 55 131 50 132 40 Z" fill="var(--gold)"/><text x="100" y="140" font-family="Fredoka" font-weight="600" font-size="106" fill="var(--gold)" text-anchor="middle">n</text></svg><span>24px</span></div>
+    </div>
+    <div class="variant-label"><b>Fredoka</b>Noticeably rounder and softer than Nunito — the bowl of the "n" is fuller. Friendlier, closer to "nurturing" than "premium."</div>
+  </div>
+
+  <div class="variant">
+    <svg class="icon-lg" viewBox="0 0 200 200">
+      <defs>
+        <filter id="glowN3" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        <filter id="glowS3" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <rect width="200" height="200" rx="44" fill="var(--navy)"/>
+      <path d="M132 40 C133 50 138 55 148 56 C138 57 133 62 132 72 C131 62 126 57 116 56 C126 55 131 50 132 40 Z" fill="var(--gold)" filter="url(#glowS3)"/>
+      <text x="100" y="140" font-family="Baloo 2" font-weight="600" font-size="104" fill="var(--gold)" text-anchor="middle" filter="url(#glowN3)">n</text>
+    </svg>
+    <div class="icon-sm-row">
+      <div><svg class="icon-40" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><path d="M132 40 C133 50 138 55 148 56 C138 57 133 62 132 72 C131 62 126 57 116 56 C126 55 131 50 132 40 Z" fill="var(--gold)"/><text x="100" y="140" font-family="Baloo 2" font-weight="600" font-size="104" fill="var(--gold)" text-anchor="middle">n</text></svg><span>40px</span></div>
+      <div><svg class="icon-24" viewBox="0 0 200 200"><rect width="200" height="200" rx="44" fill="var(--navy)"/><path d="M132 40 C133 50 138 55 148 56 C138 57 133 62 132 72 C131 62 126 57 116 56 C126 55 131 50 132 40 Z" fill="var(--gold)"/><text x="100" y="140" font-family="Baloo 2" font-weight="600" font-size="104" fill="var(--gold)" text-anchor="middle">n</text></svg><span>24px</span></div>
+    </div>
+    <div class="variant-label"><b>Baloo 2</b>Chunkiest bowl of the three, most visual weight. Warm but sits closer to "playful" than the brief's "premium, calm" target.</div>
+  </div>
+
+</div>
+
+<div class="recommendation">
+  <h2>My take</h2>
+  <p><b>Nunito Black</b> is the one I'd ship. It's the most restrained of the three — the sparkle gets to be the soft, warm detail while the letterform itself stays calm and a little more grown-up, which matches "premium, trustworthy" better than the other two. It's also the only one of the three that was already used elsewhere in your prototype, so it keeps the logo and the in-app typography feeling like one coherent system rather than two decisions made separately.</p>
+  <p><b>Fredoka</b> and <b>Baloo 2</b> both genuinely deliver more warmth and personality, if that's what you want the mark to lead with — but they also both nudge the feeling from "bedside lamp" toward "children's app," which is the exact territory you said you wanted Noorie to stay out of. Baloo 2 leans furthest that way of the three.</p>
+</div>
+
+</body>
+</html>
